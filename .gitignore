@@ -1,0 +1,16 @@
+
+# 1. Python environment files
+cv_env/
+__pycache__/
+*.pyc
+
+# 2. Heavy AI model weight assets
+*.pt
+*.task
+
+# 3. Ultralytics/YOLO generated runtime junk
+runs/
+.ultralytics/
+
+# 4. Audio assets (don't push your copyrighted MP3s!)
+*.mp3
