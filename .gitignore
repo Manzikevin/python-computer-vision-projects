@@ -14,3 +14,5 @@ runs/
 
 # 4. Audio assets (don't push your copyrighted MP3s!)
 *.mp3
+*.mp4
+*.png

@@ -12,7 +12,7 @@ VEHICLE_CLASSES = [2, 3, 5, 7]
 # 2. Choose your input source:
 # For a video file: put the video in your project folder and replace with "traffic.mp4"
 # For live webcam/traffic camera feed: use 0
-source = 0  
+source ="video.mp4" 
 
 cap = cv2.VideoCapture(source)
 
